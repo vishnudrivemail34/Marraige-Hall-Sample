@@ -1,0 +1,6 @@
+{
+  "name": "Sri Lakshmi Mahal",
+  "description": "Luxury South Indian Kalyana Mandapam website featuring venue showcases, interactive gallery, booking enquiries with WhatsApp integration, availability calendar, and a private owner administration portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
